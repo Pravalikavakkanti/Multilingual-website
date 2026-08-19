@@ -1,0 +1,942 @@
+/* ========================================
+   General
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.header {
+    background: #12355b;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 3px 15px rgba(15, 45, 75, 0.18);
+    position: relative;
+    z-index: 10;
+}
+
+.header-container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+
+.language-selector {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.language-selector select {
+    padding: 9px 35px 9px 13px;
+
+    border-radius: 7px;
+    border: 1px solid #d7e0ea;
+
+    background: white;
+    color: #1e293b;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   HERO BANNER
+======================================== */
+
+.hero-banner {
+    width: 100%;
+    height: 360px;
+
+    background-image:
+        linear-gradient(
+            rgba(13, 47, 82, 0.28),
+            rgba(13, 47, 82, 0.40)
+        ),
+        url("images/keyboard-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+
+/* subtle bottom fade */
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 45px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(241, 245, 249, 0.9)
+    );
+
+    pointer-events: none;
+}
+
+
+/* ========================================
+   HERO CONTENT
+======================================== */
+
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+
+    width: min(720px, 88%);
+
+    text-align: center;
+    color: white;
+
+    background: rgba(15, 48, 82, 0.82);
+
+    padding: 34px 45px;
+
+    border-radius: 16px;
+
+    border: 1px solid rgba(255,255,255,0.18);
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,0.22),
+        0 2px 8px rgba(0,0,0,0.10);
+
+    backdrop-filter: blur(4px);
+}
+
+.hero-overlay::before {
+    content: "RESEARCH STUDY";
+
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    padding: 5px 12px;
+
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    opacity: 0.9;
+}
+
+.hero-overlay h1 {
+    margin: 0 0 8px 0;
+
+    font-size: 40px;
+    line-height: 1.2;
+
+    letter-spacing: -0.8px;
+}
+
+.hero-overlay p {
+    margin: 0;
+
+    font-size: 17px;
+
+    opacity: 0.95;
+}
+
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+
+    margin: 45px auto 70px;
+}
+
+
+/* ========================================
+   INTRODUCTION
+======================================== */
+
+.intro-section {
+    background: white;
+
+    padding: 42px 48px;
+
+    border-radius: 18px;
+
+    margin-bottom: 35px;
+
+    border: 1px solid #dbe5ef;
+
+    box-shadow:
+        0 10px 30px rgba(18, 53, 91, 0.07);
+}
+
+.intro-section h1 {
+    position: relative;
+
+    font-size: 34px;
+
+    color: #12355b;
+
+    margin: 0 0 28px 0;
+
+    letter-spacing: -0.5px;
+}
+
+
+/* small line underneath heading */
+
+.intro-section h1::after {
+    content: "";
+
+    display: block;
+
+    width: 55px;
+    height: 4px;
+
+    margin-top: 10px;
+
+    background: #2563eb;
+
+    border-radius: 5px;
+}
+
+
+/* ========================================
+   INTRO TEXT
+======================================== */
+
+.intro-text {
+    background: #f4f8fd;
+
+    border-left: 4px solid #2563eb;
+
+    padding: 22px 25px;
+
+    border-radius: 10px;
+
+    margin: 25px 0;
+
+    box-shadow: inset 0 0 0 1px rgba(37,99,235,0.04);
+}
+
+.intro-text p {
+    margin: 0 0 14px 0;
+}
+
+.intro-text p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   INSTRUCTIONS
+======================================== */
+
+.instruction-box {
+    position: relative;
+
+    background: #f8fafc;
+
+    border: 1px solid #dce5ef;
+
+    border-left: 4px solid #12355b;
+
+    padding: 28px 30px;
+
+    border-radius: 12px;
+
+    margin: 30px 0;
+}
+
+.instruction-box h2 {
+    margin-top: 0;
+
+    color: #12355b;
+
+    font-size: 23px;
+}
+
+.instruction-box ol {
+    margin-bottom: 0;
+    padding-left: 23px;
+}
+
+.instruction-box li {
+    padding: 5px 0;
+}
+
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.primary-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #12355b;
+    color: white;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+
+    box-shadow: 0 5px 15px rgba(18,53,91,0.15);
+}
+
+.primary-button:hover {
+    background: #0d2945;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px rgba(18,53,91,0.20);
+}
+
+.primary-button:active {
+    transform: translateY(0);
+}
+
+.primary-button:disabled {
+    background: #9aa7b5;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* ========================================
+   POSTURE SECTIONS
+======================================== */
+
+.posture-section {
+    position: relative;
+
+    background: white;
+
+    padding: 38px 42px;
+
+    margin-bottom: 30px;
+
+    border-radius: 16px;
+
+    border: 1px solid #dbe5ef;
+
+    box-shadow:
+        0 8px 25px rgba(18,53,91,0.06);
+
+    overflow: hidden;
+}
+
+
+/* colored top accent */
+
+.posture-section::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 4px;
+
+    background: #2563eb;
+}
+
+.posture-section:nth-of-type(3)::before {
+    background: #16a34a;
+}
+
+.posture-section:nth-of-type(4)::before {
+    background: #ea580c;
+}
+
+
+/* ========================================
+   POSITION HEADER
+======================================== */
+
+.position-header {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    padding-bottom: 20px;
+
+    margin-bottom: 30px;
+}
+
+.position-number {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 14px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    background: #2563eb;
+
+    font-weight: bold;
+    font-size: 20px;
+
+    flex-shrink: 0;
+
+    box-shadow: 0 5px 12px rgba(37,99,235,0.18);
+}
+
+.posture-section:nth-of-type(3) .position-number {
+    background: #16a34a;
+}
+
+.posture-section:nth-of-type(4) .position-number {
+    background: #ea580c;
+}
+
+.position-header h2 {
+    margin: 0;
+
+    color: #12355b;
+
+    font-size: 25px;
+}
+
+.position-header p {
+    margin: 3px 0 0;
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* ========================================
+   POSITION CONTENT
+======================================== */
+
+.position-content {
+    display: grid;
+
+    grid-template-columns: 1.05fr 0.95fr;
+
+    gap: 38px;
+
+    margin-bottom: 30px;
+
+    align-items: start;
+}
+
+.posture-image {
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    border-radius: 12px;
+
+    border: 1px solid #dce5ef;
+
+    box-shadow:
+        0 8px 20px rgba(18,53,91,0.08);
+}
+
+.illustration-placeholder {
+    padding: 0;
+
+    background: transparent;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* ========================================
+   GUIDELINES
+======================================== */
+
+.guidelines {
+    background: #f7faff;
+
+    border: 1px solid #dce6f1;
+
+    border-left: 4px solid #12355b;
+
+    padding: 24px;
+
+    border-radius: 11px;
+}
+
+.guidelines h3 {
+    margin-top: 0;
+
+    color: #12355b;
+
+    font-size: 19px;
+}
+
+.guidelines ul {
+    margin-bottom: 0;
+
+    padding-left: 21px;
+}
+
+.guidelines li {
+    margin-bottom: 8px;
+
+    color: #475569;
+}
+
+
+/* ========================================
+   TYPING TASK
+======================================== */
+
+.typing-task {
+    margin-top: 30px;
+
+    padding-top: 28px;
+
+    border-top: 1px solid #e2e8f0;
+}
+
+.typing-task h3 {
+    color: #12355b;
+
+    font-size: 20px;
+
+    margin-top: 0;
+}
+
+.typing-text {
+    background: #f4f8fd;
+
+    padding: 20px 22px;
+
+    border-left: 4px solid #2563eb;
+
+    margin: 20px 0;
+
+    border-radius: 8px;
+
+    font-weight: 500;
+
+    color: #334155;
+}
+
+
+/* ========================================
+   TEXTAREA
+======================================== */
+
+textarea {
+    width: 100%;
+
+    min-height: 130px;
+
+    padding: 15px 16px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    resize: vertical;
+
+    font-family: Arial, sans-serif;
+
+    color: #1e293b;
+
+    background: white;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+textarea:focus {
+    outline: none;
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37,99,235,0.10);
+}
+
+
+/* ========================================
+   LIKERT SECTION
+======================================== */
+
+.likert-section {
+    margin-top: 35px;
+
+    padding: 27px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+}
+
+.likert-section h3 {
+    margin-top: 0;
+
+    color: #12355b;
+
+    font-size: 19px;
+}
+
+.likert-section > p {
+    color: #475569;
+
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   LIKERT SCALE
+======================================== */
+
+.likert-scale {
+    display: grid;
+
+    grid-template-columns: repeat(7, 1fr);
+
+    gap: 8px;
+
+    margin-top: 20px;
+}
+
+.likert-scale label {
+    position: relative;
+
+    background: white;
+
+    padding: 13px 7px;
+
+    text-align: center;
+
+    border: 1px solid #d6dee8;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+    color: #475569;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.likert-scale label:hover {
+    border-color: #2563eb;
+
+    background: #f4f8ff;
+
+    transform: translateY(-2px);
+}
+
+.likert-scale input {
+    margin-right: 5px;
+
+    accent-color: #12355b;
+}
+
+
+/* ========================================
+   SUBMIT SECTION
+======================================== */
+
+.submit-section {
+    position: relative;
+
+    background: white;
+
+    padding: 45px;
+
+    text-align: center;
+
+    border-radius: 16px;
+
+    margin-bottom: 40px;
+
+    border: 1px solid #dbe5ef;
+
+    box-shadow:
+        0 10px 30px rgba(18,53,91,0.07);
+
+    overflow: hidden;
+}
+
+.submit-section::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 4px;
+
+    background: #12355b;
+}
+
+.submit-section h2 {
+    color: #12355b;
+
+    margin-top: 0;
+
+    font-size: 27px;
+}
+
+.submit-section p {
+    max-width: 700px;
+
+    margin: 0 auto 25px;
+
+    color: #64748b;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background: #12355b;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 28px 20px;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   SCROLLBAR
+======================================== */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eef2f7;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #9aadc1;
+
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #71869d;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        width: 92%;
+    }
+
+    .header {
+        padding: 13px 0;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .language-selector {
+        font-size: 13px;
+    }
+
+    .hero-banner {
+        height: 270px;
+    }
+
+    .hero-overlay {
+        width: 90%;
+
+        padding: 26px 20px;
+
+        border-radius: 13px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 29px;
+    }
+
+    .hero-overlay p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 92%;
+
+        margin-top: 30px;
+    }
+
+    .intro-section,
+    .posture-section {
+        padding: 27px 22px;
+    }
+
+    .intro-section h1 {
+        font-size: 28px;
+    }
+
+    .position-content {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .position-header {
+        align-items: flex-start;
+    }
+
+    .position-header h2 {
+        font-size: 22px;
+    }
+
+    .likert-scale {
+        grid-template-columns: 1fr;
+    }
+
+    .likert-scale label {
+        padding: 12px;
+    }
+
+    .submit-section {
+        padding: 35px 22px;
+    }
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+    .header-container {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .hero-banner {
+        height: 250px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 25px;
+    }
+
+    .hero-overlay::before {
+        font-size: 9px;
+    }
+
+    .position-number {
+        width: 45px;
+        height: 45px;
+
+        border-radius: 11px;
+
+        font-size: 17px;
+    }
+}

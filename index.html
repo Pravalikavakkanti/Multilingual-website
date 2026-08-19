@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keyboard Posture Study</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="header-container">
+
+            <div class="logo">
+                Keyboard Posture Study
+            </div>
+
+            <div class="language-selector">
+
+                <label for="language">
+                    Language:
+                </label>
+
+                <select id="language">
+
+                    <option value="en">English</option>
+
+                    <option value="hi">हिन्दी</option>
+
+                    <option value="te">తెలుగు</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO BANNER -->
+    <section class="hero-banner">
+
+    <div class="hero-overlay">
+
+        <h1 data-i18n="heroTitle">
+            Keyboard Posture Study
+        </h1>
+
+        <p data-i18n="heroSubtitle">
+            Explore your typing experience across different keyboard positions.
+        </p>
+
+        <p class="hero-reference" data-i18n="heroReference">
+            (Based on concepts discussed in Chapter 15 of Anthropology-Based Computing by John N. A. Brown, 2016)
+        </p>
+
+    </div>
+
+</section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+
+        <!-- INTRODUCTION -->
+        <section class="intro-section">
+
+            <div class="intro-text">
+
+                <p data-i18n="intro1">
+                    Welcome to this study exploring the experience of typing
+                    with different keyboard positions.
+                </p>
+
+                <p data-i18n="intro2">
+                    In this study, you will try three different keyboard
+                    positions: flat, positive incline, and negative incline.
+                    After completing the typing task for each position,
+                    you will be asked to rate your experience.
+                </p>
+
+            </div>
+
+
+            <!-- HOW STUDY WORKS -->
+            <div class="instruction-box">
+
+                <h2 data-i18n="howStudyWorks">
+                    How the Study Works
+                </h2>
+
+                <ol>
+
+                    <li data-i18n="step1">
+                        Read the guidelines for the keyboard position.
+                    </li>
+
+                    <li data-i18n="step2">
+                        Set your keyboard to the required position.
+                    </li>
+
+                    <li data-i18n="step3">
+                        Complete the typing task.
+                    </li>
+
+                    <li data-i18n="step4">
+                        Rate your typing experience using the Likert scale.
+                    </li>
+
+                    <li data-i18n="step5">
+                        Repeat the process for all three keyboard positions.
+                    </li>
+
+                </ol>
+
+            </div>
+
+
+            <button
+                id="startStudyBtn"
+                class="primary-button"
+                data-i18n="startStudy">
+
+                Start Study
+
+            </button>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- FLAT POSITION -->
+        <!-- ================================= -->
+
+        <section class="posture-section">
+
+            <div class="position-header">
+
+                <span class="position-number">
+                    01
+                </span>
+
+                <div>
+
+                    <h2 data-i18n="flatTitle">
+                        Flat Keyboard Position
+                    </h2>
+
+                    <p data-i18n="flatDescription">
+                        Place your keyboard flat on the desk surface.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="position-content">
+
+                <div class="illustration-placeholder">
+
+                    <img
+                        src="images/flat.PNG"
+                        alt="Flat Keyboard Position"
+                        class="posture-image">
+
+                </div>
+
+
+                <div class="guidelines">
+
+                    <h3 data-i18n="guidelines">
+                        Guidelines
+                    </h3>
+
+                    <ul>
+
+                        <li data-i18n="commonGuide1">
+                            Place the keyboard flat on the desk.
+                        </li>
+
+                        <li data-i18n="commonGuide2">
+                            Position yourself comfortably at the desk.
+                        </li>
+
+                        <li data-i18n="commonGuide3">
+                            Keep your hands in a comfortable typing position.
+                        </li>
+
+                        <li data-i18n="commonGuide4">
+                            Complete the typing task at your normal pace.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- TYPING TASK -->
+            <div class="typing-task">
+
+                <h3 data-i18n="typingTask">
+                    Typing Task
+                </h3>
+
+                <p data-i18n="typingInstruction">
+                    Type the following text in the box below:
+                </p>
+
+                <div
+                    class="typing-text"
+                    data-i18n="typingText">
+
+                    The quick brown fox jumps over the lazy dog.
+
+                </div>
+
+                <textarea
+                    placeholder="Type the text here..."
+                    data-i18n-placeholder="typingPlaceholder"
+                    rows="5">
+                </textarea>
+
+            </div>
+
+
+            <!-- FLAT LIKERT SCALE -->
+            <div class="likert-section">
+
+                <h3 data-i18n="flatExperience">
+                    Your Experience — Flat Position
+                </h3>
+
+                <p data-i18n="flatQuestion">
+                    How easy or difficult was your typing experience
+                    with the keyboard in the flat position?
+                </p>
+
+                <div class="likert-scale">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="flat-rating"
+                            value="1">
+                        <span data-i18n="extremelyDifficult">
+                            Extremely Difficult
+                        </span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="flat-rating"
+                            value="2">
+                        <span data-i18n="difficult">
+                            Difficult
+                        </span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="flat-rating"
+                            value="3">
+                        <span data-i18n="neutral">
+                            Neutral
+                        </span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="flat-rating"
+                            value="4">
+                        <span data-i18n="easy">
+                            Easy
+                        </span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="flat-rating"
+                            value="5">
+                        <span data-i18n="extremelyEasy">
+                            Extremely Easy
+                        </span>
+                    </label>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- POSITIVE INCLINE -->
+        <!-- ================================= -->
+
+        <section class="posture-section">
+
+            <div class="position-header">
+
+                <span class="position-number">
+                    02
+                </span>
+
+                <div>
+
+                    <h2 data-i18n="positiveTitle">
+                        Positive Incline
+                    </h2>
+
+                    <p data-i18n="positiveDescription">
+                        Place the back of the keyboard higher than the front.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="position-content">
+
+                <div class="illustration-placeholder">
+
+                    <img
+                        src="images/positive.PNG"
+                        alt="Positive Incline"
+                        class="posture-image">
+
+                </div>
+
+
+                <div class="guidelines">
+
+                    <h3 data-i18n="guidelines">
+                        Guidelines
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            Raise the back of the keyboard to create an incline.
+                        </li>
+
+                        <li>
+                            Position yourself comfortably at the desk.
+                        </li>
+
+                        <li>
+                            Keep your hands in a comfortable typing position.
+                        </li>
+
+                        <li>
+                            Complete the typing task at your normal pace.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- TYPING TASK -->
+            <div class="typing-task">
+
+                <h3 data-i18n="typingTask">
+                    Typing Task
+                </h3>
+
+                <p data-i18n="typingInstruction">
+                    Type the following text in the box below:
+                </p>
+
+                <div
+                    class="typing-text"
+                    data-i18n="typingText">
+
+                    The quick brown fox jumps over the lazy dog.
+
+                </div>
+
+                <textarea
+                    placeholder="Type the text here..."
+                    data-i18n-placeholder="typingPlaceholder"
+                    rows="5">
+                </textarea>
+
+            </div>
+
+
+            <!-- POSITIVE INCLINE LIKERT -->
+            <div class="likert-section">
+
+                <h3 data-i18n="positiveExperience">
+                    Your Experience — Positive Incline
+                </h3>
+
+                <p data-i18n="positiveQuestion">
+                    How easy or difficult was your typing experience
+                    with the keyboard in the positive incline position?
+                </p>
+
+                <div class="likert-scale">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="incline-rating"
+                            value="1">
+                        <span>Extremely Difficult</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="incline-rating"
+                            value="2">
+                        <span>Difficult</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="incline-rating"
+                            value="3">
+                        <span>Neutral</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="incline-rating"
+                            value="4">
+                        <span>Easy</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="incline-rating"
+                            value="5">
+                        <span>Extremely Easy</span>
+                    </label>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- NEGATIVE INCLINE -->
+        <!-- ================================= -->
+
+        <section class="posture-section">
+
+            <div class="position-header">
+
+                <span class="position-number">
+                    03
+                </span>
+
+                <div>
+
+                    <h2 data-i18n="negativeTitle">
+                        Negative Incline
+                    </h2>
+
+                    <p data-i18n="negativeDescription">
+                        Place the front of the keyboard higher than the back.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="position-content">
+
+                <div class="illustration-placeholder">
+
+                    <img
+                        src="images/negative.PNG"
+                        alt="Negative Incline"
+                        class="posture-image">
+
+                </div>
+
+
+                <div class="guidelines">
+
+                    <h3 data-i18n="guidelines">
+                        Guidelines
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            Raise the front of the keyboard to create a negative incline.
+                        </li>
+
+                        <li>
+                            Position yourself comfortably at the desk.
+                        </li>
+
+                        <li>
+                            Keep your hands in a comfortable typing position.
+                        </li>
+
+                        <li>
+                            Complete the typing task at your normal pace.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- TYPING TASK -->
+            <div class="typing-task">
+
+                <h3 data-i18n="typingTask">
+                    Typing Task
+                </h3>
+
+                <p data-i18n="typingInstruction">
+                    Type the following text in the box below:
+                </p>
+
+                <div
+                    class="typing-text"
+                    data-i18n="typingText">
+
+                    The quick brown fox jumps over the lazy dog.
+
+                </div>
+
+                <textarea
+                    placeholder="Type the text here..."
+                    data-i18n-placeholder="typingPlaceholder"
+                    rows="5">
+                </textarea>
+
+            </div>
+
+
+            <!-- NEGATIVE INCLINE LIKERT -->
+            <div class="likert-section">
+
+                <h3 data-i18n="negativeExperience">
+                    Your Experience — Negative Incline
+                </h3>
+
+                <p data-i18n="negativeQuestion">
+                    How easy or difficult was your typing experience
+                    with the keyboard in the negative incline position?
+                </p>
+
+                <div class="likert-scale">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="decline-rating"
+                            value="1">
+                        <span>Extremely Difficult</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="decline-rating"
+                            value="2">
+                        <span>Difficult</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="decline-rating"
+                            value="3">
+                        <span>Neutral</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="decline-rating"
+                            value="4">
+                        <span>Easy</span>
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="decline-rating"
+                            value="5">
+                        <span>Extremely Easy</span>
+                    </label>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- SUBMIT -->
+        <!-- ================================= -->
+
+        <section class="submit-section">
+
+            <h2 data-i18n="completeStudy">
+                Complete the Study
+            </h2>
+
+            <p data-i18n="completeDescription">
+                Once you have completed all three keyboard positions
+                and rated your experience, submit your responses.
+            </p>
+
+            <button
+                class="primary-button"
+                data-i18n="submitResponses">
+
+                Submit Responses
+
+            </button>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Keyboard Posture Study
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
